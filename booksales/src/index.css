@@ -1,7 +1,7 @@
-/* http://meyerweb.com/eric/tools/css/reset/ 
-   v2.0 | 20110126
-   License: none (public domain)
-*/
+/* =========================================================
+   CSS RESET
+   Based on Meyer Reset - Modified for BookSales Theme
+   ========================================================= */
 
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
@@ -12,8 +12,8 @@ b, u, i, center,
 dl, dt, dd, ol, ul, li,
 fieldset, form, label, legend,
 table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed, 
-figure, figcaption, footer, header, hgroup, 
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
 menu, nav, output, ruby, section, summary,
 time, mark, audio, video {
 	margin: 0;
@@ -23,26 +23,104 @@ time, mark, audio, video {
 	font: inherit;
 	vertical-align: baseline;
 }
-/* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure, 
+
+/* HTML5 display-role reset */
+article, aside, details, figcaption, figure,
 footer, header, hgroup, menu, nav, section {
 	display: block;
 }
+
 body {
 	line-height: 1;
 }
+
+/* Remove list style */
 ol, ul {
 	list-style: none;
 }
+
+/* Remove quote indentation */
 blockquote, q {
 	quotes: none;
 }
 blockquote:before, blockquote:after,
 q:before, q:after {
 	content: '';
-	content: none;
 }
+
+/* Table cleanup */
 table {
 	border-collapse: collapse;
 	border-spacing: 0;
+}
+
+/* =========================================================
+   GLOBAL THEME STYLING (BookSales Theme)
+   ========================================================= */
+
+/* Body Global Theme */
+body {
+	font-family: "Inter", sans-serif;
+	background-color: #f8fafc; /* lembut, modern */
+	color: #1e293b; /* abu gelap elegan */
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* Global Heading Style */
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 700;
+	color: #0b2f52; /* biru gelap elegan BookSales */
+	line-height: 1.3;
+	margin-bottom: 0.5rem;
+}
+
+/* Global Text Style */
+p {
+	color: #475569;
+	font-size: 1rem;
+	line-height: 1.6;
+	margin-bottom: 1rem;
+}
+
+/* Link Style */
+a {
+	text-decoration: none;
+	color: #0b61ff;
+	transition: 0.2s ease;
+}
+a:hover {
+	color: #ef0c0c; /* warna merah tema BookSales */
+}
+
+/* Button Reset */
+button {
+	cursor: pointer;
+	font-family: inherit;
+	border: none;
+	outline: none;
+}
+
+/* Images */
+img {
+	max-width: 100%;
+	display: block;
+}
+
+/* Smooth animations default */
+* {
+	box-sizing: border-box;
+}
+
+/* Input & Form Elements */
+input, textarea, select {
+	font-family: inherit;
+	border: 1px solid #cbd5e1;
+	padding: 0.5rem;
+	border-radius: 6px;
+	outline: none;
+}
+input:focus, textarea:focus, select:focus {
+	border-color: #0b61ff;
+	box-shadow: 0 0 0 3px rgba(11, 97, 255, 0.2);
 }
